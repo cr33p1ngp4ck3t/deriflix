@@ -1,7 +1,4 @@
 "use client";
-
-import React from "react";
-
 export type Operation = "differentiate" | "integrate" | "solve";
 
 interface SidebarProps {
@@ -51,7 +48,7 @@ export default function Sidebar({ operation, setOperation }: SidebarProps) {
 							Find the indefinite integral
 						</div>
 					</button>
-					<button
+					{/* <button
 						className={`text-left px-4 py-3 rounded-lg font-medium transition-all ${
 							operation === "solve"
 								? "bg-indigo-600 text-white shadow-sm"
@@ -67,7 +64,7 @@ export default function Sidebar({ operation, setOperation }: SidebarProps) {
 						>
 							Find equation roots
 						</div>
-					</button>
+					</button> */}
 				</nav>
 
 				<div className="mt-8 p-4 bg-gray-50 rounded-lg border border-gray-200">
